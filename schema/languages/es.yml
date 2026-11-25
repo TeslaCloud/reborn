@@ -1,0 +1,23 @@
+#
+# Este es el archivo de idioma de tu esquema.
+# Pon aquí todas las frases que quieras traducir.
+#
+# Aunque no es obligatorio, recomendamos encarecidamente usar
+# el sistema de idiomas en lugar de escribir el texto directamente en el código.
+#
+# El formato básico es el siguiente:
+# *Código ISO 639-1 del idioma*:
+#   nombre_de_la_categoria:
+#     nombre_de_la_frase: "Contenido de la frase"
+#
+# Ten en cuenta que las categorías de YAML funcionan EXACTAMENTE como las tablas de Lua,
+# lo que significa que a una categoría NO se le puede asignar una cadena.
+#
+es:
+  reborn:
+    welcome_text: "¡Bien, Flux funciona correctamente!"
+    faction:
+      citizen:
+        title: "Ciudadano"
+        description: "Una persona corriente que vive en una ciudad."
+        phys_desc: "Alto."

@@ -1,0 +1,23 @@
+#
+# Voici le fichier de langue de votre schéma.
+# Mettez ici toutes les phrases que vous souhaitez traduire.
+#
+# Ce n'est pas obligatoire, mais nous vous conseillons vivement d'utiliser
+# le système de langues plutôt que d'écrire le texte directement dans le code.
+#
+# Le format de base est le suivant :
+# *Code ISO 639-1 de la langue* :
+#   nom_de_la_categorie:
+#     nom_de_la_phrase: "Contenu de la phrase"
+#
+# Notez que les catégories YAML fonctionnent EXACTEMENT comme les tables Lua,
+# ce qui veut dire qu'on ne peut PAS assigner une chaîne à une catégorie.
+#
+fr:
+  reborn:
+    welcome_text: "Super, Flux fonctionne correctement !"
+    faction:
+      citizen:
+        title: "Citoyen"
+        description: "Une personne ordinaire qui vit dans une ville."
+        phys_desc: "Grand."
