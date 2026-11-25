@@ -7,7 +7,6 @@ FACTION.name = 'reborn.faction.citizen.title'
 FACTION.description = 'reborn.faction.citizen.description'
 FACTION.phys_desc = 'reborn.faction.citizen.phys_desc'
 FACTION.color = Color(225, 185, 135)
-FACTION.material = 'reborn/demo_faction.jpg'
 FACTION.name_template = '{name}'
 FACTION.has_gender = true
 FACTION.random_names = {
