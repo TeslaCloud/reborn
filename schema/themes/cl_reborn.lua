@@ -1,3 +1,7 @@
+--- The theme of the schema, the one it is played with by default. It builds on the factory
+-- theme of Flux and changes the accent colors, the layout of the main menu sidebar, the menu
+-- music and the bars, and answers the GetWelcomeTextColor theme hook of the schema.
+
 THEME.author  = 'TeslaCloud Studios'
 THEME.id      = 'reborn'
 THEME.parent  = 'factory'
